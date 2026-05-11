@@ -1,0 +1,43 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Raylib",
+      "type": "shell",
+      "command": "C:/msys64/mingw64/bin/g++.exe",
+      "args": [
+        "-g",
+        "-std=c++17",
+
+        "${workspaceFolder}/main.cpp",
+        "${workspaceFolder}/GameHub.cpp",
+
+        "${workspaceFolder}/ChessGame.cpp",
+        "${workspaceFolder}/MemoryCardGame.cpp",
+        "${workspaceFolder}/PingPongGame.cpp",
+        "${workspaceFolder}/SlidePuzzleGame.cpp",
+        "${workspaceFolder}/SnakeGame.cpp",
+        "${workspaceFolder}/TicTacToeGame.cpp",
+        "${workspaceFolder}/WordSearchGame.cpp",
+        "${workspaceFolder}/SudokuGame.cpp",
+        "${workspaceFolder}/MinesweeperGame.cpp",
+
+        "-o",
+        "${workspaceFolder}/outDebug.exe",
+
+        "-IC:/msys64/mingw64/include",
+        "-LC:/msys64/mingw64/lib",
+
+        "-lraylib",
+        "-lopengl32",
+        "-lgdi32",
+        "-lwinmm"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

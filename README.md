@@ -67,7 +67,10 @@ Run the compiled executable:
 
 This project was proudly developed by our team of 4 for our OOP course. 
 
-*(Feel free to add your team members' names or GitHub profiles here!)*
+Syed Ahmed Abbas 
+Hasher Hasanat Habib
+Abdul Wasay
+Haroon Rasheed
 
 ---
 
